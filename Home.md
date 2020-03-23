@@ -6,5 +6,5 @@ Our goal is to build a flexible application for deploying podcasts to as many po
 
 ***
 ## Quick links
-
+* [Revision History (this page)](https://github.com/ryangurn/casty/wiki/Home/_history)
 * [Requirements](requirements)
