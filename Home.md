@@ -5,6 +5,9 @@ Casty is meant to help with the technical requirements of publishing podcasts to
 Our goal is to build a flexible application for deploying podcasts to as many podcast distribution channels as possible. This will require building the application in a modular way in order to allow for the addition of new distribution channels that have differing requirements. 
 
 ***
+## Author
+Ryan Gurnick (ryangurnick@gmail.com)
+
 ## Quick links
 * [Revision History (this page)](https://github.com/ryangurn/casty/wiki/Home/_history)
 * [Requirements](requirements)
