@@ -24,3 +24,10 @@ At this present time there are various different ways to deal with publishing po
 
 ### Justification for a new system
 In general previous procedures for publishing, podcasts require a huge amount of human hours for work that is able to be automated. Additionally, the technical solutions that are being used by current implementations need to be improved to allow for improved contribution accessibility. The idea behind this is to provide the same level of service that large organizations call normal, and made that service level less expensive and additionally open-source. 
+
+### Operational Features
+There are a wide variety of operational features that need to be supported to ensure the smooth operation of a podcast application, but more importantly, allow the teams that spend their time on developing wonderful content to focus on the **content**. Below are a list of both specific and general needs for an application that provides a fully featured ecosystem around podcasts. 
+
+1. Multi-user support (This application should allow many people to use it at the same time without overlap)
+2. Database usage (This application needs to store data in a non-filebased form.)
+3. Generate assets for many podcasts within the same system (This should allow the team to generate more than one set of assets and all host them in the same place, additionally this would assist in providing a more complete idea of statistics overall for all podcasts.) 
