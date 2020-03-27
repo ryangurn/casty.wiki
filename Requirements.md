@@ -16,9 +16,10 @@ Most major podcast distribution channels (eg: iTunes, Spotify) require the gener
 * [Spotify Podcast Specification V1.6](https://podcasters.spotify.com/terms/Spotify_Podcast_Delivery_Specification_v1.6.pdf)
 
 At this present time there are various different ways to deal with publishing podcasts, none of which are optimal. Let's break each of them down and attempt to gain additional context.
-* **Manually Generate RSS Files:** 
-* **Use an aggregator:** 
-* **Utilize another open-source generator:** 
+* **Manually Generate RSS Files:** Some organizations will assign people who understand enough about the specific RSS podcast standard needed and request that they generate static assets that can be updated by hand if needed. These generated assets along with the audio itself will be hosted and linked up to the podcast distribution channel.
 
+* **Use an aggregator:** There are a variety of podcast content aggregators that are supported by each podcast distribution channels. These companies and organizations will handle the process provided that information about each podcast is provided along with the audio itself. Here are some helpful resources provided by the podcast distribution channels: [iTunes Connect Aggregators](https://itunespartner.apple.com/en/podcasts/partnersearch) & [Spotify Aggregators](https://podcasters.spotify.com/faq#how-do-i-get-my-podcast-on-spotify)
+
+* **Utilize an open-source generator:** There are some wonderful projects that use a wide range of technologies to help publish podcasts. Some of them have interfaces that are intended to make the process easier and others are merely a command-line interface. Depending on what is needed these can be wonderful however the feature sets are restricted by various years of legacy support. Over the years many of the podcast distribution channels have worked to improve their processes for publishing and viewing minimal statistics however the open source solutions have seemingly not met that challenge just yet. 
 
 ### Justification for a new system
