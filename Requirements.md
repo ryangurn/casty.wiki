@@ -33,3 +33,4 @@ There are a wide variety of operational features that need to be supported to en
 3. Generate assets for many podcasts within the same system (This should allow the team to generate more than one set of assets and all host them in the same place, additionally this would assist in providing a more complete idea of statistics overall for all podcasts.) 
 4. Easy to expand (Applications change size all the time, allow for easy updates, improvements, and bug fixes in the long term)
 5. Ensure maintainability (With the deployment of this application, each major version should aim to be supported for as long as possible by the development teams. This means that all features should be developed to work on any version. The idea is that all features will be backward and forward compatible throughout software versions for this application. 
+6. Provide analytics data when possible to assist creative people in being creative. 
